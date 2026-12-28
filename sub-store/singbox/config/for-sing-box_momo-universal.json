@@ -490,6 +490,40 @@
     },
     {
       "type": "selector",
+      "tag": "Apple Intelligence",
+      "outbounds": [
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国",
+        "🎯 全球直连"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "Apple 媒体",
+      "outbounds": [
+        "🎯 全球直连",
+        "🚀 节点选择",
+        "🇺🇸 美国",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇭🇰 香港"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "苹果服务",
+      "outbounds": [
+        "🎯 全球直连",
+        "🚀 节点选择",
+        "🇺🇸 美国",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇭🇰 香港"
+      ]
+    },
+    {
+      "type": "selector",
       "tag": "GLOBAL",
       "interrupt_exist_connections": true,
       "outbounds": [
@@ -498,7 +532,10 @@
         "🎯 全球直连",
         "🎮 全球游戏",
         "🐟 漏网之鱼",
-        "♻️ 自动选择"
+        "♻️ 自动选择",
+        "Apple Intelligence",
+        "Apple 媒体",
+        "苹果服务"
       ]
     },
     {
@@ -641,6 +678,21 @@
         "action": "route",
         "clash_mode": "global",
         "outbound": "GLOBAL"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple_ai",
+        "outbound": "Apple Intelligence"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple_media",
+        "outbound": "Apple 媒体"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple_base",
+        "outbound": "苹果服务"
       },
       {
         "action": "reject",
@@ -869,6 +921,27 @@
         "type": "remote",
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/geolocation-!cn.srs",
         "format": "binary",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple_ai",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_ai.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple_media",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_media.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple_base",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_base.json",
         "download_detour": "🎯 全球直连"
       }
     ],

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "albert.apple.com",
+        "captive.apple.com",
+        "gs.apple.com",
+        "idmsa.apple.com",
+        "identity.apple.com",
+        "time.apple.com",
+        "time-ios.apple.com",
+        "time-macos.apple.com",
+        "doh.dns.apple.com",
+        "mask.icloud.com",
+        "mask-h2.icloud.com",
+        "mask-api.icloud.com",
+        "appldnld.apple.com",
+        "configuration.apple.com",
+        "gdmf.apple.com",
+        "gdmf-ados.apple.com",
+        "gg.apple.com",
+        "ig.apple.com",
+        "mesu.apple.com",
+        "oscdn.apple.com",
+        "osrecovery.apple.com",
+        "skl.apple.com",
+        "swcdn.apple.com",
+        "swdist.apple.com",
+        "swdownload.apple.com",
+        "swscan.apple.com",
+        "updates-http.cdn-apple.com",
+        "updates.cdn-apple.com",
+        "gsra.apple.com",
+        "gateway.icloud.com",
+        "itunes.apple.com",
+        "apps.apple.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "push.apple.com",
+        "icloud.com",
+        "icloud.com.cn",
+        "icloud-content.com",
+        "apple-cloudkit.com",
+        "me.com",
+        "apple-dns.net",
+        "appstore.com",
+        "mzstatic.com",
+        "apps-marketplace.apple.com",
+        "apple.com",
+        "apple.com.cn",
+        "aaplimg.com",
+        "apple.co",
+        "apple-mapkit.com",
+        "cdn-apple.com",
+        "itunes.com"
+      ]
+    }
+  ]
+}

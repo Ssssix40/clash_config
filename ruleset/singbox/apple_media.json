@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "music.apple.com",
+        "tv.apple.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "apple.news"
+      ]
+    }
+  ]
+}
