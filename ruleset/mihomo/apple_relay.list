@@ -1,5 +1,0 @@
-# Apple relay / managed category, domain-based only
-# Match specific services before generic Apple.list.
-DOMAIN,mask.icloud.com
-DOMAIN,mask-h2.icloud.com
-DOMAIN,mask-api.icloud.com

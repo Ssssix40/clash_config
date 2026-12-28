@@ -229,88 +229,23 @@ proxy-groups:
       - 日本节点
       - 韩国节点
       - 手动切换
-  - name: 苹果基础服务
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
-    type: select
-    proxies:
-      - DIRECT
-      - 节点选择
-      - 香港节点
-      - 台湾节点
-      - 狮城节点
-      - 日本节点
-      - 美国节点
-      - 手动切换
   - name: Apple Intelligence
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
     type: select
     proxies:
       - 狮城节点
       - 日本节点
       - 美国节点
       - AI-UNHK
-      - 节点选择
       - DIRECT
-  - name: iCloud Private Relay
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
+  - name: Apple 媒体
     type: select
     proxies:
       - DIRECT
       - 节点选择
-      - 香港节点
-      - 台湾节点
+      - 美国节点
       - 狮城节点
       - 日本节点
-      - 美国节点
-      - 手动切换
-  - name: 苹果系统更新
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
-    type: select
-    proxies:
-      - DIRECT
-      - 节点选择
       - 香港节点
-      - 台湾节点
-      - 狮城节点
-      - 日本节点
-      - 美国节点
-      - 手动切换
-  - name: iCloud
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
-    type: select
-    proxies:
-      - DIRECT
-      - 节点选择
-      - 香港节点
-      - 台湾节点
-      - 狮城节点
-      - 日本节点
-      - 美国节点
-      - 手动切换
-  - name: Apple Music & TV
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
-    type: select
-    proxies:
-      - 节点选择
-      - DIRECT
-      - 香港节点
-      - 台湾节点
-      - 狮城节点
-      - 日本节点
-      - 美国节点
-      - 手动切换
-  - name: App Store
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
-    type: select
-    proxies:
-      - DIRECT
-      - 节点选择
-      - 香港节点
-      - 台湾节点
-      - 狮城节点
-      - 日本节点
-      - 美国节点
-      - 手动切换
   - name: 苹果服务
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
     type: select
@@ -447,13 +382,8 @@ proxy-groups:
       - 微软Bing
       - 微软云盘
       - 微软服务
-      - 苹果基础服务
       - Apple Intelligence
-      - iCloud Private Relay
-      - 苹果系统更新
-      - iCloud
-      - Apple Music & TV
-      - App Store
+      - Apple 媒体
       - 苹果服务
       - 游戏平台
       - 网易音乐
@@ -575,51 +505,23 @@ rule-providers:
     interval: 86400
     format: text
     type: http
-  AppleCore:
-    url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_core.list
-    path: ./ruleset/apple_core.list
+  Apple_ai:
+    url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_ai.list
+    path: ./ruleset/apple_ai.list
     behavior: classical
     interval: 86400
     format: text
     type: http
-  AppleIntelligence:
-    url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_intelligence.list
-    path: ./ruleset/apple_intelligence.list
-    behavior: classical
-    interval: 86400
-    format: text
-    type: http
-  AppleRelay:
-    url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_relay.list
-    path: ./ruleset/apple_relay.list
-    behavior: classical
-    interval: 86400
-    format: text
-    type: http
-  AppleUpdate:
-    url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_update.list
-    path: ./ruleset/apple_update.list
-    behavior: classical
-    interval: 86400
-    format: text
-    type: http
-  AppleCloud:
-    url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_cloud.list
-    path: ./ruleset/apple_cloud.list
-    behavior: classical
-    interval: 86400
-    format: text
-    type: http
-  AppleMedia:
+  Apple_media:
     url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_media.list
     path: ./ruleset/apple_media.list
     behavior: classical
     interval: 86400
     format: text
     type: http
-  AppleStore:
-    url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_store.list
-    path: ./ruleset/apple_store.list
+  Apple_base:
+    url: https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/mihomo/apple_base.list
+    path: ./ruleset/apple_base.list
     behavior: classical
     interval: 86400
     format: text
@@ -781,13 +683,9 @@ rules:
   - "RULE-SET,Bing,微软Bing"
   - "RULE-SET,OneDrive,微软云盘"
   - "RULE-SET,Microsoft,微软服务"
-  - "RULE-SET,AppleCore,苹果基础服务"
-  - "RULE-SET,AppleIntelligence,Apple Intelligence"
-  - "RULE-SET,AppleRelay,iCloud Private Relay"
-  - "RULE-SET,AppleUpdate,苹果系统更新"
-  - "RULE-SET,AppleCloud,iCloud"
-  - "RULE-SET,AppleMedia,Apple Music & TV"
-  - "RULE-SET,AppleStore,App Store"
+  - "RULE-SET,Apple_ai,Apple Intelligence"
+  - "RULE-SET,Apple_media,Apple 媒体"
+  - "RULE-SET,Apple_base,苹果服务"
   - "RULE-SET,Apple,苹果服务"
   - "RULE-SET,Telegram,电报消息"
   - "RULE-SET,OpenAi,OpenAi"

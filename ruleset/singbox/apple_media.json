@@ -6,6 +6,11 @@
         "music.apple.com",
         "tv.apple.com"
       ]
+    },
+    {
+      "domain_suffix": [
+        "apple.news"
+      ]
     }
   ]
 }
