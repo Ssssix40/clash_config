@@ -1,0 +1,12 @@
+# Apple core / managed category, domain-based only
+# Match specific services before generic Apple.list.
+DOMAIN,albert.apple.com
+DOMAIN,captive.apple.com
+DOMAIN,gs.apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,identity.apple.com
+DOMAIN,time.apple.com
+DOMAIN,time-ios.apple.com
+DOMAIN,time-macos.apple.com
+DOMAIN,doh.dns.apple.com
+DOMAIN-SUFFIX,push.apple.com

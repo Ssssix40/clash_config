@@ -1,0 +1,4 @@
+# Apple media / managed category, domain-based only
+# Match specific services before generic Apple.list.
+DOMAIN,music.apple.com
+DOMAIN,tv.apple.com

@@ -472,6 +472,109 @@
     },
     {
       "type": "selector",
+      "tag": "苹果基础服务",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🎯 全球直连",
+        "🚀 节点选择",
+        "🇭🇰 香港",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "Apple Intelligence",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国",
+        "🚀 节点选择",
+        "🎯 全球直连"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "iCloud Private Relay",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🎯 全球直连",
+        "🚀 节点选择",
+        "🇭🇰 香港",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "苹果系统更新",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🎯 全球直连",
+        "🚀 节点选择",
+        "🇭🇰 香港",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "iCloud",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🎯 全球直连",
+        "🚀 节点选择",
+        "🇭🇰 香港",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "Apple Music & TV",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🚀 节点选择",
+        "🎯 全球直连",
+        "🇭🇰 香港",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "App Store",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🎯 全球直连",
+        "🚀 节点选择",
+        "🇭🇰 香港",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "苹果服务",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🎯 全球直连",
+        "🚀 节点选择",
+        "🇭🇰 香港",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国"
+      ]
+    },
+    {
+      "type": "selector",
       "tag": "🐟 漏网之鱼",
       "interrupt_exist_connections": true,
       "outbounds": [
@@ -497,6 +600,14 @@
         "🖐️ 手动选择",
         "🎯 全球直连",
         "🎮 全球游戏",
+        "苹果基础服务",
+        "Apple Intelligence",
+        "iCloud Private Relay",
+        "苹果系统更新",
+        "iCloud",
+        "Apple Music & TV",
+        "App Store",
+        "苹果服务",
         "🐟 漏网之鱼",
         "♻️ 自动选择"
       ]
@@ -643,6 +754,46 @@
         "outbound": "GLOBAL"
       },
       {
+        "action": "route",
+        "rule_set": "Apple-Core",
+        "outbound": "苹果基础服务"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple-Intelligence",
+        "outbound": "Apple Intelligence"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple-Relay",
+        "outbound": "iCloud Private Relay"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple-Update",
+        "outbound": "苹果系统更新"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple-Cloud",
+        "outbound": "iCloud"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple-Media",
+        "outbound": "Apple Music & TV"
+      },
+      {
+        "action": "route",
+        "rule_set": "Apple-Store",
+        "outbound": "App Store"
+      },
+      {
+        "action": "route",
+        "rule_set": "GeoSite-Apple",
+        "outbound": "苹果服务"
+      },
+      {
         "action": "reject",
         "protocol": "quic"
       },
@@ -672,6 +823,11 @@
           "GeoIP-Private"
         ],
         "outbound": "🎯 全球直连"
+      },
+      {
+        "action": "route",
+        "rule_set": "GeoIP-Apple",
+        "outbound": "苹果服务"
       },
       {
         "action": "route",
@@ -869,6 +1025,69 @@
         "type": "remote",
         "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/geolocation-!cn.srs",
         "format": "binary",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple-Core",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_core.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple-Intelligence",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_intelligence.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple-Relay",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_relay.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple-Update",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_update.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple-Cloud",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_cloud.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple-Media",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_media.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "Apple-Store",
+        "type": "remote",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/Ssssix40/clash_config/refs/heads/main/ruleset/singbox/apple_store.json",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "GeoSite-Apple",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.srs",
+        "download_detour": "🎯 全球直连"
+      },
+      {
+        "tag": "GeoIP-Apple",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geoip/apple.srs",
         "download_detour": "🎯 全球直连"
       }
     ],

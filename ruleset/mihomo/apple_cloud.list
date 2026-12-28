@@ -1,0 +1,9 @@
+# Apple cloud / managed category, domain-based only
+# Match specific services before generic Apple.list.
+DOMAIN,gateway.icloud.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,apple-dns.net

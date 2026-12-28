@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "music.apple.com",
+        "tv.apple.com"
+      ]
+    }
+  ]
+}

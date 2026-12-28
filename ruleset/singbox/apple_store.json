@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "itunes.apple.com",
+        "apps.apple.com"
+      ],
+      "domain_suffix": [
+        "appstore.com",
+        "mzstatic.com",
+        "apps-marketplace.apple.com"
+      ]
+    }
+  ]
+}

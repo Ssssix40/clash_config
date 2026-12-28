@@ -1,0 +1,7 @@
+# Apple store / managed category, domain-based only
+# Match specific services before generic Apple.list.
+DOMAIN,itunes.apple.com
+DOMAIN,apps.apple.com
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,apps-marketplace.apple.com

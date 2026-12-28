@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "appldnld.apple.com",
+        "configuration.apple.com",
+        "gdmf.apple.com",
+        "gdmf-ados.apple.com",
+        "gg.apple.com",
+        "ig.apple.com",
+        "mesu.apple.com",
+        "oscdn.apple.com",
+        "osrecovery.apple.com",
+        "skl.apple.com",
+        "swcdn.apple.com",
+        "swdist.apple.com",
+        "swdownload.apple.com",
+        "swscan.apple.com",
+        "updates-http.cdn-apple.com",
+        "updates.cdn-apple.com",
+        "gsra.apple.com"
+      ]
+    }
+  ]
+}
